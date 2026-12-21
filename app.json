@@ -1,0 +1,74 @@
+{
+  "expo": {
+    "name": "Milke",
+    "slug": "milke",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "milke",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F6F4FF",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.milke.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "LSApplicationQueriesSchemes": [
+          "upi",
+          "tez",
+          "phonepe",
+          "paytmmp",
+          "bhim",
+          "credpay"
+        ],
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "associatedDomains": []
+    },
+    "android": {
+      "package": "com.milke.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#4C1D95",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "milke",
+              "host": "join"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "Milke — मिलके Group Payments",
+      "shortName": "Milke",
+      "themeColor": "#6D28D9",
+      "backgroundColor": "#F6F4FF"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#2E1065",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 220
+        }
+      ],
+      "expo-font"
+    ]
+  }
+}
